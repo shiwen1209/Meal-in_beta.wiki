@@ -19,7 +19,7 @@
 
 ### Recipe comment - Full CRUD  (optional)
 
-## search 
+## Search 
 - search by category, prep time, ingredient  ( by the end o
 - search by tags 
 - budget
