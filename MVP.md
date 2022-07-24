@@ -33,6 +33,7 @@
 - User update, delete a Meaplan
 - User can copy an existing Meal paln and make update and generate a new meal plan
 - A meal plan finalized can auto generate a grocery list with ingredients and amounts to buy
+- printable 
 
 
 ## Bonus Feature 
