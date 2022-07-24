@@ -1,12 +1,15 @@
 
 ## User auth 
+- Users can sign up, sign in, log out
+- Users can use a demo login to try the site
+- Users can't use certain features without logging in (creating posts, comments and likes)
 
 ## User -CRUD
-- User is able to create and update and brife user profile 
+- User is able to create and update and brief user profile including username, profile pic and about
 
 ## Recipe CRUD
-- create and update and delete recipes
-- including Ingredient date 
+- User can create and update and delete recipes
+- Recipe including Ingredients
 
 ### Recipes ratings 
 - User can create and update ratings of the recipes they've tried 
