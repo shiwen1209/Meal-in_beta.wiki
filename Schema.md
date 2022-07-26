@@ -43,15 +43,25 @@ rating
 ## Meal Plans 
  - name 
 - owner id
-- [meal day]
+- meal _days : [
+{
+   - day (mon - sun)
+   - bkft_recipe_id
+   - lunch_recipe_id
+   - dinner_recipe_id
+}
 
-### Meal day
-- day (mon - sun)
-- bkft_recipe_id
-- lunch_recipe_id
-- dinner_recipe_id
-- meal_plan_id
+{
+   - day (mon - sun)
+   - bkft_recipe_id
+   - lunch_recipe_id
+   - dinner_recipe_id
+}
 
+....
+
+
+]
 
 ## Recipe_Ingredients
 - ingredient id
